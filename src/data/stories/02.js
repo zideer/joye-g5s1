@@ -11,7 +11,7 @@ export default {
     src: 'images/stories/02.webp',
     alt: '九月的午后，房间里男孩趴在桌沿，手指点着摊开的笔记本，女孩侧过脸用下巴轻轻贴着他的额头',
     description:
-      '九月周末的家中书桌：摊开的笔记本上一行行小字和一道被擦掉的铅笔印；一岁多的男孩趴在桌沿，胖手指点在纸上；女孩侧过头，用下巴轻轻抵着他的额头，两人都安静；窗外下午的光，桌上散着削尖的铅笔。柔软、安静、有一点点心酸又暖的气氛。',
+      '九月周末的家中书桌：摊开的笔记本上画着一行行弯弯扭扭的线条；一岁多的男孩趴在桌沿，胖手指点在纸上；女孩侧过头，用脸颊轻轻贴着他的额头，两人都安静；窗外下午的光，桌上散着削尖的铅笔。柔软、安静、有一点点心酸又暖的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, at a home desk on a September afternoon. An open notebook with rows of small handwriting, and a faint erased pencil line; a one-year-old boy leans on the desk edge, one chubby finger pointing at the page; a girl turns her head and presses her chin gently against his forehead, both quiet; afternoon light through the window, sharpened pencils on the desk. Soft, quiet, tenderly bittersweet mood. No text, no letters. 4:3."
   },

@@ -11,7 +11,7 @@ export default {
     src: 'images/stories/11.webp',
     alt: '深蓝色的夜空下，四个孩子裹着毯子并排坐在楼顶平台上仰望天空，一道流星划过，旁边摆着零食和一张星图，城市灯火在远处亮着',
     description:
-      '秋夜城市楼顶的观星场景：深蓝近黑的夜空里一道银亮的流星斜斜划过；四个孩子并排坐在铺开的毯子上，都仰着头，一个女孩裹着毯子只露出脸，一个胖男孩手里拿着拆了一半的薯片，一个男孩腿上摊着一张星图，另一个安静地抱着膝盖；旁边放着保温杯和手电筒，远处城市的灯火像撒落的碎金。安静、辽阔、屏息等待的气氛。',
+      '秋夜城市楼顶的观星场景：深蓝近黑的夜空里一道银亮的流星斜斜划过；四个孩子并排坐在铺开的毯子上，都仰着头，一个女孩裹着毯子只露出脸，一个胖男孩手里拿着拆了一半的薯片，一个戴眼镜的男孩腿上摊着一张星图，一个扎两条低辫的女孩抱着膝盖；旁边放着保温杯和手电筒，远处城市的灯火像撒落的碎金。安静、辽阔、屏息等待的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, four children on a city rooftop at night watching a meteor shower in late October. A bright silver meteor streaks across a deep navy sky full of faint stars; the four sit on a blanket, faces upturned — a braided girl wrapped in a blanket, a chubby boy holding a half-opened bag of chips, a short-haired boy with a star map on his knees, a quiet boy hugging his knees; a thermos and a flashlight beside them, city lights far below like scattered gold. Quiet, vast, breath-holding atmosphere, no text. 4:3."
   },

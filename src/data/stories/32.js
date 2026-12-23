@@ -9,9 +9,9 @@ export default {
     '一月十四日，期末考试。考场打乱，佳宜坐在别班的教室里，监考老师是个不认识的阿姨。语文卷的作文题是《那一刻，我长大了》。她想了很久，写下的那一刻不是弟弟会说话，也不是领奖学金，而是“陈老师在讲台上念我的问题：我真的学会提问了吗”的那一节课。数学卷最后一道题，她把草稿纸上的推理从头到尾写完了，一个字没擦。交卷时，她在心里对自己说：想完了。',
   cover: {
     src: 'images/stories/32.webp',
-    alt: '期末考场的教室，孩子们低头答题，窗外是冬天的光，一个扎羊角辫的女孩握笔写得专注，桌面摆着草稿纸和橡皮，黑板上写着考试科目',
+    alt: '期末考场的教室，孩子们低头答题，窗外是冬天的光，一个别着星星发卡的女孩握笔写得专注，桌面摆着草稿纸和橡皮，黑板擦得干净',
     description:
-      '安静的小学期末考场：不同的教室，单人单桌，孩子们低头答题；冬天的阳光从窗户斜进来，在桌面上切出一块亮；一个扎羊角辫的女孩执笔伏案，写得专注，草稿纸上密密麻麻；桌上摆着橡皮、直尺和一支备用的黑笔；黑板上写着考试科目的字样，讲台边坐着一位陌生的监考老师。安静、紧张、笔尖摩擦纸张的气氛。',
+      '安静的小学期末考场：不同的教室，单人单桌，孩子们低头答题；冬天的阳光从窗户斜进来，在桌面上切出一块亮；一个别着星星发卡的女孩执笔伏案，写得专注，草稿纸上密密麻麻；桌上摆着橡皮、直尺和一支备用的黑笔；黑板擦得干净，讲台边站着一位陌生的监考老师。安静、紧张、笔尖摩擦纸张的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a quiet exam classroom in a Chinese primary school in January. Single desks spaced apart, children bent over their papers; winter sunlight slanting through windows cutting a bright block on desks; a braided girl writing attentively, her scratch paper covered with figures; eraser, ruler and a spare black pen on the desk; subject words on the blackboard, an unfamiliar invigilator sitting by the desk; hushed, focused, pencil-scratching atmosphere, no readable text. 4:3."
   },

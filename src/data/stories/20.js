@@ -9,9 +9,9 @@ export default {
     '妈妈评职称，要交一篇论文，题目叫“基于日清月结的财务小实践”。这几天，妈妈每晚把弟弟哄睡后就趴在电脑前，写两行，删一行，删了又写。佳宜第一次知道：大人的作业没有老师批，格式还要分摘要、关键词。她帮妈妈倒水、哄弟弟、当第一个读者。卡住的那晚，她给妈妈出了个主意：“你就写你每天做的事。”妈妈拍了下脑门，一晚上写了三页。交稿那天早上，妈妈对着镜子补口红，像极了一个去交作业的小学生。',
   cover: {
     src: 'images/stories/20.webp',
-    alt: '冬夜的书房里，妈妈坐在电脑前揉着太阳穴，桌上摊着论文打印稿和红笔，扎羊角辫的女孩端着一杯热水走进来，碗垫上还有切好的橙子',
+    alt: '冬夜的书房里，妈妈坐在电脑前揉着太阳穴，桌上摊着论文打印稿和红笔，别着星星发卡的女孩端着一杯热水走进来，碗垫上还有切好的橙子',
     description:
-      '冬夜的居家书房：台灯下，一位年轻妈妈坐在电脑前，一手扶额，手指停在键盘上，屏幕的光照着她的侧脸；桌上摊着几页打印稿，上面有红笔圈改的痕迹，旁边是计算器和一支铅笔；一个扎羊角辫的女孩小心翼翼地端着一杯冒着热气的热水走进来，托盘边还有切好摆成花瓣的橙子；弟弟的玩具小兔落在桌角。安静、疲惫但温暖的家庭气氛。',
+      '冬夜的居家书房：台灯下，一位年轻妈妈坐在电脑前，一手扶额，手指停在键盘上，屏幕的光照着她的侧脸；桌上摊着几页打印稿，上面有红笔圈改的痕迹，旁边是计算器和一支铅笔；一个别着星星发卡的女孩小心翼翼地端着一杯冒着热气的热水走进来，托盘边还有切好摆成花瓣的橙子；弟弟的玩具小兔落在桌角。安静、疲惫但温暖的家庭气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a home desk on a winter night. A young mother at a laptop, one hand on her forehead, fingers paused on the keyboard, screen light on her face; printed pages with red-pen marks on the desk, a calculator and pencil beside; a braided girl carefully carrying a cup of steaming water in, with orange slices shaped like petals on the tray; a baby's toy rabbit on the corner of the desk. Quiet, tired yet warm family mood, no readable text. 4:3."
   },

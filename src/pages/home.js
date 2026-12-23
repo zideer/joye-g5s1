@@ -291,7 +291,7 @@ const twoWorlds = () => `
     <div class="world-grid">
       <article class="world-card">
         <div class="world-card__image">
-          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的地垫上，一岁半的男孩朝着姐姐跑过来，姐姐蹲在三步外张着手等他" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的地毯上，一岁半的男孩穿着米白色针织连体衣，扶着沙发站稳了，脚边摊着洞洞书、一只黄绿色的球和一块积木" width="1024" height="768" loading="lazy" />
         </div>
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#B98A3E;--tag-soft:#FBF0D7">在家里</span>

@@ -9,9 +9,9 @@ export default {
     '十二月三日上午，天忽然下雪了。先是一粒一粒，落在窗玻璃上，像谁在轻轻敲门；后来是一团一团，把整个操场变成一张白纸。早读课没法上了，陈老师干脆让大家去操场看雪十分钟。子默奔出去张嘴接雪，恒之说雪花是六个瓣，依菡画一片雪花，清和伸手接了半天，什么都没接到。放学回家，一岁半的弟弟第一次见雪，一次次伸手接，一次次摊开手心——每一次都是空的。他抬头看我，像在问：它到底去哪儿了？',
   cover: {
     src: 'images/stories/22.webp',
-    alt: '初雪的操场上，一群孩子仰头张嘴接雪，一个扎羊角辫的女孩蹲在窗边看雪，一个男孩张开手掌接住雪花，远处教学楼屋顶都白了',
+    alt: '初雪的操场上，孩子们仰头接雪，一个胖男孩蹦得老高张嘴接雪，一个戴眼镜的男孩摊开手掌接住一片雪花，一个女孩坐在长椅上画雪花，别着星星发卡的女孩蹲着看掌心的雪花，远处教学楼屋顶都白了',
     description:
-      '十二月清晨的初雪校园：细密的雪团从灰白的天空飘落，操场薄薄一层白；一群孩子仰着脸、张着嘴接雪，一个胖男孩蹦得老高；一个扎马尾的女孩在窗边伸手；一个扎羊角辫的女孩蹲下看着掌心里的一粒雪花将化未化；教学楼的红屋顶上积了一层薄雪；空气里满是安静的欣喜。明亮、轻盈、初见雪的狂欢气氛。',
+      '十二月清晨的初雪校园：细密的雪团从灰白的天空飘落，操场薄薄一层白；一群孩子仰着脸、张着嘴接雪，一个穿红棉袄的胖男孩蹦得老高；一个戴圆眼镜的男孩摊开手掌接住一片雪花；一个扎两条低辫、戴眼镜的女孩坐在长椅上画六瓣雪花；一个齐耳短发、别蓝色发卡的女孩高举双手接雪；一个别着星星发卡的女孩蹲下看着掌心里的一粒雪花将化未化；教学楼的红屋顶上积了一层薄雪；空气里满是安静的欣喜。明亮、轻盈、初见雪的狂欢气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary-school yard during the first snowfall in December. Fine snowflakes drifting from a pale sky, the playground dusted white; children looking up with open mouths and outstretched hands, a chubby boy jumping high; a girl crouching watching a snowflake melt on her palm; red rooftops dusted with snow; quiet, bright, delighted mood of a first snow, no text. 4:3."
   },

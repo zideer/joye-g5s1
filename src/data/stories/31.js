@@ -9,9 +9,9 @@ export default {
     '期末考试前一天，弟弟忽然会跑了。不是快走，是跑——两只胳膊往后张，身子前倾，冲过来刹不住，一脑袋撞在佳宜腿上。从那天起，家里的沙发变成了“起跑线”，茶几角贴上了防撞条，奶奶端着饭碗跟在后面追。他摔了一跤，磕了下巴，哭了十秒钟，爬起来又跑。佳宜明天要考试，可这一晚她坐在沙发上看着弟弟跑来跑去，忽然觉得，比考试更要紧的事，正在她眼前发生。',
   cover: {
     src: 'images/stories/31.webp',
-    alt: '冬日傍晚的客厅里，一个一岁半的男孩张着两只胳膊往前跑，身子前倾，穿棉袜的脚丫子快要离地，扎羊角辫的女孩蹲在几步外张开手臂等着接他，奶奶端着碗在后面追',
+    alt: '冬日傍晚的客厅里，一个一岁半的男孩张着两只胳膊往前跑，身子前倾，穿棉袜的脚丫子快要离地，别着星星发卡的女孩蹲在几步外张开手臂等着接他，奶奶端着碗在后面追',
     description:
-      '冬日傍晚的温暖客厅：暖黄灯光下，一个穿毛衣的小男孩奋力奔跑，两只胳膊向后张着，身子前倾，棉袜小脚一前一后，脸蛋红扑扑；几步之外，扎羊角辫的女孩蹲下身张开双臂笑着迎接；背景里奶奶端着碗迈步追来，沙发边贴着防撞条，地毯一角卷起；窗外是深蓝色的冬夜。欢乐、慌乱、满是烟火气的家庭傍晚气氛。',
+      '冬日傍晚的温暖客厅：暖黄灯光下，一个穿毛衣的小男孩奋力奔跑，两只胳膊张开着，身子前倾，棉袜小脚一前一后，脸蛋红扑扑；几步之外，别着星星发卡的女孩蹲下身张开双臂笑着迎接；背景里奶奶端着碗迈步追来，沙发边贴着防撞条，地毯一角卷起；窗外是深蓝色的冬夜。欢乐、慌乱、满是烟火气的家庭傍晚气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a cozy winter-evening living room in China. Under warm lamp light, a toddler in a sweater running with both arms swept back, leaning forward, socked feet mid-stride, cheeks rosy; a few steps away a braided girl crouches with open arms, laughing; in the background grandma hurries with a bowl, corner guards on the coffee table, a rug corner curled; deep-blue winter night outside. Joyful, bustling, warm domestic mood, no text. 4:3."
   },

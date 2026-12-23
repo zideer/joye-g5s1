@@ -9,9 +9,9 @@ export default {
     '凌晨两点，弟弟的哭声把全家叫醒了。体温计上的数字是三十九度二，红得像个小灯笼。爸爸找药，妈妈抱着弟弟一遍遍用温水降温，凌晨的家里人人都在转。佳宜被赶回去睡觉，却隔着门缝睡不着。天亮时烧退了一点，她带着一身疲惫去上学，小队全体都察觉了。放学冲回家，弟弟退烧了，看见她，伸出两只手要“抱抱”——那是他词典里，她最喜欢的词。',
   cover: {
     src: 'images/stories/17.webp',
-    alt: '深夜的卧室里，妈妈抱着脸颊通红的婴儿坐在床边，额头上贴着退热贴，奶奶端着温水，门缝边站着披外套的女孩',
+    alt: '深夜的卧室里，妈妈抱着脸颊通红的一岁半男孩坐在床边，额头上贴着退热贴，奶奶端着温水，爸爸举着体温计，门边站着披外套的女孩',
     description:
-      '深夜的卧室，只有一盏台灯亮着：妈妈坐在床边，怀里抱着一个脸颊通红的一岁男孩，男孩额头贴着退热贴，闭着眼睛，听着都难受；奶奶端着一杯温水俯身过来，爸爸拿着体温计；门口的位置，一个披着外套的女孩握着门框，探头往里看，脸上满是担心。安静的深夜，紧张但不慌乱的家庭气氛。',
+      '深夜的卧室，只有一盏台灯亮着：妈妈坐在床边，怀里抱着一个脸颊通红的一岁半男孩，男孩额头贴着退热贴，闭着眼睛，看着都难受；奶奶端着一杯温水俯身过来，爸爸举着体温计；门口的位置，一个别着星星发卡、披着外套的女孩握着门框，探头往里看，脸上满是担心。安静的深夜，紧张但不慌乱的家庭气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese bedroom late at night lit by one warm lamp. A mother sits on the bed holding a one-year-old boy with flushed cheeks and a cooling patch on his forehead; grandma leans in with a cup of warm water, dad holds a thermometer; at the door a girl in a coat over pajamas grips the doorframe and peeks in with worried eyes. Quiet, tense but not panicked family atmosphere, night beyond the window, no text. 4:3."
   },

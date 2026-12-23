@@ -9,9 +9,9 @@ export default {
     '期中之后的家长会，学生不参加。晚上七点，妈妈去了学校，佳宜在家写作业，一个字写了十分钟。九点二十，妈妈回来，没提分数，先说陈老师在会上出的一道题：“0.999……和 1，谁大？”请家长们当场作答。四十二个大人，只有九个人敢写下答案，大多数人写的是“说不清”。妈妈说她终于明白，佳宜为什么只写了一半。签字的时候，她在卷子上写了一句：“下次想完。”',
   cover: {
     src: 'images/stories/18.webp',
-    alt: '夜晚的书桌前，妈妈弯腰在摊开的数学卷子上签字，女孩趴在桌边偷看，台灯把两个人的影子投在墙上，桌角放着一支红笔',
+    alt: '夜晚的书桌前，妈妈弯腰在摊开的卷子上做着小记号，女孩趴在桌边偷看，台灯把两个人的影子投在墙上，桌角放着一支红笔',
     description:
-      '温暖的夜晚书桌场景：台灯下摊着一张画了红勾与红叉的数学卷子，一支红笔；一位年轻妈妈弯腰在卷子一角写字，神情温柔；一个扎羊角辫的女孩趴在桌边，睁大眼睛偷偷看着妈妈写下的字；墙上两个人的影子叠在一起；窗外是深色的夜，远处教楼的灯还亮着。安静、柔软、带点紧张的温情气氛。',
+      '温暖的夜晚书桌场景：台灯下摊着一张画了红勾与红叉的数学卷子，一支红笔；一位年轻妈妈弯腰在卷子一角用红笔做着小记号，神情温柔；一个别着星星发卡的女孩趴在桌边，睁大眼睛偷偷看着；墙上两个人的影子叠在一起；窗外是深色的夜，远处教楼的灯还亮着。安静、柔软、带点紧张的温情气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a cozy desk at night lit by a warm lamp. A math test paper with red ticks and crosses lies open, a red pen beside it; a young mother bends over writing in a corner of the paper, her face gentle; a braided girl leans on the desk watching secretly with wide eyes; their shadows overlap on the wall; deep night outside the window, a distant school building lit. Quiet, tender, slightly nervous warm mood, no readable text. 4:3."
   },

@@ -9,9 +9,9 @@ export default {
     '十二月的第十二天晚上，弟弟在门口站着，清清楚楚地叫了一声“姐姐”。全家愣了三秒。奶奶的锅铲停在锅沿上，妈妈的手停在半空，爸爸从沙发上站起来。佳宜自己反而没动，她蹲下去，看着弟弟，让他再叫一遍。九月的词卡、十月的贝壳、十一月的高烧——三个月，词典上那空着的第十行，终于有字了。当晚，她在《小豆子词典》上写完那一行，在日期后面加了一个小小的括号：等了九十六天。',
   cover: {
     src: 'images/stories/24.webp',
-    alt: '冬夜的玄关灯光下，一个一岁半的男孩仰着脸张着嘴，扎羊角辫的女孩蹲在他面前与他平视，两人的额头几乎挨在一起，奶奶和妈妈在厨房门口回头看着',
+    alt: '冬夜的玄关灯光下，一个一岁半的男孩仰着脸张着嘴，别着星星发卡的女孩蹲在他面前与他平视，两人的额头几乎挨在一起，奶奶和妈妈在厨房门口回头看着',
     description:
-      '温暖的冬夜玄关：暖黄的顶灯下，一个一岁半的男孩站着仰起脸，嘴巴微张，像刚喊出什么；一个扎羊角辫的女孩蹲下身与他平视，脸上是又惊又喜的笑；背景厨房门口，一位系围裙的奶奶握着锅铲回头看，一位年轻妈妈端着碗站在旁边；地上有一双小小的棉拖鞋和一只滚落的皮球。安静又喧腾的、被一个小声音定住的家庭时刻。',
+      '温暖的冬夜玄关：暖黄的顶灯下，一个一岁半的男孩站着仰起脸，嘴巴微张，像刚喊出什么；一个别着星星发卡的女孩蹲下身与他平视，脸上是又惊又喜的笑；背景厨房门口，一位系围裙的奶奶握着锅铲回头看，一位年轻妈妈端着碗站在旁边；地上有一双小小的棉拖鞋和一只滚落的皮球。安静又喧腾的、被一个小声音定住的家庭时刻。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a cozy winter-night entryway in a Chinese home. Under warm ceiling light, a toddler boy standing with his face lifted, mouth slightly open as if just calling out; a braided girl crouching at his eye level, her face a mix of surprise and joy; in the background by the kitchen door, a grandma holding a spatula and a young mother holding a bowl both turned to look; tiny cotton slippers and a rolling ball on the floor. A family moment frozen by one small voice, no text. 4:3."
   },

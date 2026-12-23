@@ -9,9 +9,9 @@ export default {
     '二零三一年的第一天，爸爸说，新年第一天，全家要做一件从没做过的事：去爬城北那座二百多米的小山。奶奶腿脚不好，走到半山腰的亭子就歇了；弟弟被爸爸背在背上走完全程，一路上对着山谷“啊——”地喊回声。到了山顶，全城就在脚下，学校的北楼像一颗红色的印章。下山路上，弟弟第一次说出了“山”这个字。晚上，佳宜在新日记本的第一页写下：2031。',
   cover: {
     src: 'images/stories/28.webp',
-    alt: '元旦清晨的山路上，爸爸背着穿棉袄的幼儿，扎羊角辫的女孩扶着奶奶走在旁边，山道两侧是冬天的树，远处城市在晨雾中铺开',
+    alt: '元旦清晨的山路上，爸爸背着穿棉袄的幼儿，别着星星发卡的女孩牵着奶奶走在旁边，山道两侧是冬天的树，远处城市在晨雾中铺开',
     description:
-      '元旦清晨的登山道：清冽的冬日晨光，山路石阶蜿蜒向上，两旁是落光了叶子的树和常绿灌木；爸爸背着穿红棉袄的幼儿走在前面，幼儿兴奋地张着手；扎羊角辫的女孩扶着头发花白的奶奶慢慢走；妈妈拎着装水和橘子的布袋跟在后面；远处山下的城市在薄薄的晨雾里铺开，能隐约看见红色的教学楼。清冷、明朗、暖洋洋的家庭元旦气氛。',
+      '元旦清晨的登山道：清冽的冬日晨光，山路石阶蜿蜒向上，两旁是落光了叶子的树和常绿灌木；爸爸背着穿红棉袄的幼儿走在前面，幼儿兴奋地张着手；一个别着星星发卡的女孩牵着头发花白的奶奶慢慢走；妈妈拎着装水和橘子的布袋跟在后面；远处山下的城市在薄薄的晨雾里铺开，能隐约看见红色的教学楼。清冷、明朗、暖洋洋的家庭元旦气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a mountain path on New Year's morning in China. Crisp winter dawn light on winding stone steps, bare trees and green shrubs along the way; a father carrying a toddler in a red padded jacket on his back, the toddler reaching out excitedly; a braided girl helping a white-haired grandma up the steps; a mother following with a cloth bag of water and oranges; below, a city spreading in thin morning mist, a red school building faintly visible. Cold, bright, warm New Year family mood, no text. 4:3."
   },

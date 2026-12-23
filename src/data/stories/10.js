@@ -11,7 +11,7 @@ export default {
     src: 'images/stories/10.webp',
     alt: '傍晚的操场台阶上，一个胖男孩抱着膝盖坐着，校服白衬衫还穿在身上，三个同学在他身边坐下，远处礼堂的灯还亮着',
     description:
-      '秋天傍晚的小学操场：灰蓝色的暮色里，一个胖胖的男孩坐在台阶上抱着膝盖，白衬衫有些皱，胸口别着的号码牌还没摘；一个扎羊角辫的女孩坐在他旁边，一个短头发男孩站在下一级台阶上，一个安静的男孩递过去一瓶水；远处礼堂的窗户还亮着暖黄的灯，操场上没有人，只有几片落叶。安静、有点沉、但不悲凉的气氛。',
+      '秋天傍晚的小学操场：灰蓝色的暮色里，一个胖胖的男孩坐在台阶上抱着膝盖，白衬衫有些皱，胸口别着的号码牌还没摘；一个别着星星发卡的女孩坐在他旁边，一个戴圆眼镜、穿橙色毛衣的男孩站在下一级台阶上，一个穿海军领外套的瘦高男孩蹲着递过去一瓶水；远处礼堂的窗户还亮着暖黄的灯，操场上没有人，只有几片落叶。安静、有点沉、但不悲凉的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a primary-school playground at autumn dusk in China. A chubby boy sitting on steps hugging his knees, white shirt wrinkled, a paper number tag still pinned to his chest; a braided girl sitting beside him, a short-haired boy standing one step below, a quiet boy offering a bottle of water; the auditorium windows glowing warm yellow in the distance, empty playground, a few fallen leaves. Quiet, slightly heavy but not sorrowful mood, no readable text. 4:3."
   },

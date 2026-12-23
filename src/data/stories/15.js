@@ -9,9 +9,9 @@ export default {
     '五年级第一次期中考试。全班都绷着：恒之把错题本翻烂了边，子默破天荒地不踢球，依菡新配的眼镜终于看清了每一行字。数学卷子最后一道题：“0.999……和 1，谁大？”佳宜只写了一半的推理，拿了 2 分。出分那天，她 91，恒之 98 却也闷闷不乐，子默 79 举着卷子满教室跑。吴老师讲评时说：“它俩是一个数的两件衣服。”陈老师说，期中是一个逗号，不是句号。',
   cover: {
     src: 'images/stories/15.webp',
-    alt: '考试后的教室里，一個胖男孩高举着卷子跑过课桌间，周围同学表情各异——有的笑、有的托腮、有的盯着自己的卷子，扎羊角辫的女孩回头看着窗外的樟树',
+    alt: '考试后的教室里，一个胖男孩高举着卷子跑过课桌间，周围同学表情各异——有的笑、有的托腮、有的盯着自己的卷子，别着星星发卡的女孩回头看着窗外的樟树',
     description:
-      '十一月上午的阳光教室：一个胖男孩高举着一张试卷在课桌间奔跑，笑得见牙不见眼；旁边有同学起哄，有人趴在桌上装死；扎羊角辫的女孩回过头，看着窗外；窗外的樟树叶子黄了一半；黑板边贴着“期中，加油”的粉笔字已擦去一半；课桌上摊着卷子和红笔。真实、热闹、酸甜交织的校园气氛。',
+      '十一月上午的阳光教室：一个胖男孩高举着一张试卷在课桌间奔跑，笑得见牙不见眼；旁边有同学起哄，有人趴在桌上装死；别着星星发卡的女孩回过头，看着窗外；窗外的樟树叶子黄了一半；黑板上留着被擦去一半的粉笔擦痕；课桌上摊着卷子和红笔。真实、热闹、酸甜交织的校园气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a sunny November classroom in a Chinese primary school after exams. A chubby boy running between desks holding a test paper high, grinning ear to ear; classmates reacting — some cheering, one slumped on the desk, others comparing papers; a braided girl looking out of the window at a half-yellow camphor tree; chalk words half-erased on the blackboard; papers and red pens on desks. Lively, authentic, bittersweet school mood, no readable text. 4:3."
   },

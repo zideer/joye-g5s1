@@ -9,9 +9,9 @@ export default {
     '九月最后一个周一，陈老师在班会上宣布：学校改选大队委，每班推一名候选人，这周五报名。李子默想要这个机会，嘴上却先逞强：“谁爱去谁去。”提名环节教室静了很久，恒之第一个站起来：“我提名李子默，他能把全操场的人都喊回来。”依菡和佳宜跟着补充理由，子默自己站起来，紧张得说不出话，最后憋出一嗓子把窗玻璃都震了。放学路上他问佳宜：“要是输了怎么办？”',
   cover: {
     src: 'images/stories/07.webp',
-    alt: '五年级教室里，一个胖胖的男孩涨红着脸站在座位旁，一手攥着衣角，全班同学回头看他，扎羊角辫的女孩侧身望着他笑，黑板上写着班会的主题',
+    alt: '五年级教室里，一个胖胖的男孩涨红着脸站在座位旁，一手攥着衣角，全班同学回头看他，别着星星发卡的女孩侧身望着他笑，黑板擦得干净',
     description:
-      '秋天下午的教室：一个胖胖的男孩从座位上半站起来，脸涨得通红，一只手攥着衣角，嘴巴张得大大的像刚喊出一句话；周围同学纷纷转头看他，有笑的，有鼓掌的；扎羊角辫的女孩坐在斜前方，回头笑着；sunshine穿过窗户落在课桌上，黑板上有粉笔字痕迹。既紧张又温暖、带点喜剧感的班级气氛。',
+      '秋天下午的教室：一个胖胖的男孩从座位上半站起来，脸涨得通红，一只手攥着衣角，嘴巴张得大大的像刚喊出一句话；周围同学纷纷转头看他，有笑的，有鼓掌的；别着星星发卡的女孩坐在斜前方，回头笑着；阳光穿过窗户落在课桌上，黑板上留着淡淡的粉笔擦痕。既紧张又温暖、带点喜剧感的班级气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an autumn afternoon in a Chinese fifth-grade classroom. A chubby boy half-risen from his seat, face flushed red, one hand gripping his shirt hem, mouth open wide as if just shouting; classmates turning to look at him, some laughing, some clapping; a braided girl in the front diagonal seat looks back smiling; sunlight through windows onto desks, chalk traces on the blackboard. Nervous yet warm, slightly comedic classroom mood, no readable text. 4:3."
   },

@@ -11,7 +11,7 @@ export default {
     src: 'images/stories/08.webp',
     alt: '秋天的海边，四个孩子和一个个子高高的男孩站在沙滩上，海浪滚着白边涌向岸边，一个女孩坐在礁石旁画画，一个胖男孩对着大海张开双臂',
     description:
-      '国庆秋日的海边：宽阔的沙滩上，五个孩子面向大海——一个扎羊角辫的女孩抱着膝盖站在湿沙上，一个短头发男孩低头看手腕上的表，一个胖男孩张开双臂对着浪喊话，一个女孩坐在礁石旁摊开素描本，一个瘦高的男孩指着海平线说话；海浪卷着白边涌上来，天空高远，有几只海鸥。开阔、自由、带着咸味的快乐气氛。',
+      '国庆秋日的海边：宽阔的沙滩上，五个孩子面向大海——一个别着星星发卡的女孩抱着膝盖蹲在湿沙上，一个短头发男孩低头看手腕上的表，一个胖男孩张开双臂对着浪喊话，一个女孩坐在礁石旁摊开素描本，一个瘦高的男孩指着海平线说话；海浪卷着白边涌上来，天空高远，有几只海鸥。开阔、自由、带着咸味的快乐气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an autumn beach in China on a bright October day. Five children on wide wet sand facing the sea: a braided girl hugging her knees, a short-haired boy checking his watch, a chubby boy with arms spread shouting at the waves, a girl sketching on a rock, a tall thin boy pointing at the horizon; waves rolling in with white edges, high sky, a few seagulls. Open, breezy, joyful salty atmosphere, no text. 4:3."
   },

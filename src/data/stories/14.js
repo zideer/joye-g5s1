@@ -11,7 +11,7 @@ export default {
     src: 'images/stories/14.webp',
     alt: '秋夜的餐桌灯下，几个孩子围着一台打开后盖的老式红灯牌收音机研究，桌上摆着螺丝刀和棉签，奶奶系着围裙站在厨房门口擦手笑着看',
     description:
-      '秋夜的家庭餐桌：一盏暖黄的吊灯下，一台砖头大小的老式收音机被拆开了后盖，露出里面的元件，几个孩子围着它——一个男孩举着螺丝刀，一个女孩递棉签，一个胖男孩趴在桌边看，扎羊角辫的女孩端着一支小手电；桌上散着电池、小螺丝和抹布；背景厨房门口，一位系围裙的白发奶奶擦着手，笑着往这边看。温暖、专注、带点怀旧色调的气氛。',
+      '秋夜的家庭餐桌：一盏暖黄的吊灯下，一台砖头大小的老式收音机被拆开了后盖，露出里面的元件，几个孩子围着它——一个扎两条低辫的女孩一手握着螺丝刀、一手拿着棉签，一个戴圆眼镜的男孩在后面探头，一个胖男孩趴在桌边看，别着星星发卡的女孩举着一支小手电；桌上散着电池、小螺丝和抹布；背景厨房门口，一位系围裙的白发奶奶擦着手，笑着往这边看。温暖、专注、带点怀旧色调的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an autumn evening around a Chinese dining table under a warm pendant lamp. An old brick-sized vintage radio with its back panel opened, inner components visible; four children gathered around it — a boy holding a screwdriver, a girl passing a cotton swab, a chubby boy leaning over the table, a braided girl holding a small flashlight; batteries, tiny screws and a rag scattered on the table; in the background a white-haired grandma in an apron wipes her hands by the kitchen door, smiling. Warm, focused, faintly nostalgic mood, no readable text. 4:3."
   },

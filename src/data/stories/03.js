@@ -9,9 +9,9 @@ export default {
     '开学第二周，“数学思维”开课。吴老师不急着讲题，先问：小数点为什么叫“点”？她把 3.6 和 36 并排写在黑板上：“同一个 3，同一个 6，点在哪儿，命就在哪儿。”一张超市小票的找错练习，让全班第一次感到，一个那么小的点，位置站错了，什么都白搭。',
   cover: {
     src: 'images/stories/03.webp',
-    alt: '九月下午的教室里，黑板上写着数字和一个小数点，女孩在座位上低头圈出草稿纸上的小数点，窗外树影印在黑板上',
+    alt: '九月下午的教室里，黑板上留着几行粉笔笔迹和一个圆圆的粉笔点，女孩在座位上低头看着草稿纸，窗外树影印在黑板上',
     description:
-      '九月下午的数学教室：黑板上并排写着数字和小数点，粉笔灰在光里飘；穿黄色背带裙的女孩坐在窗边座位上，低头用铅笔在草稿纸上圈出小数点，神情专注；窗外的树影一格一格印在黑板上，被风晃得轻轻移动。安静、专注、有一点较真的课堂气氛。',
+      '九月下午的数学教室：黑板上留着几行粉笔笔迹和一个圆圆的粉笔点，粉笔灰在光里飘；穿黄色背带裙的女孩坐在窗边座位上，低头用铅笔在草稿纸上的几个圆点间圈画，神情专注；窗外的树影一格一格印在黑板上，被风晃得轻轻移动。安静、专注、有一点较真的课堂气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a math classroom on a September afternoon. Numbers and a decimal point written side by side on the blackboard, chalk dust floating in the light; a girl in a yellow pinafore dress at a window-side desk, head down, circling a decimal point on her scratch paper, focused; tree shadows printed on the blackboard, swaying gently in the wind. Quiet, focused, slightly earnest classroom mood. No text, no letters. 4:3."
   },

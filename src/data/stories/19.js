@@ -9,9 +9,9 @@ export default {
     '陈老师宣布：期末每个班要出一本作文集，人手一册，还能送给爸妈。书名和封面，全交给同学。子默起的书名被全票否决，恒之的太像说明书；佳宜在黑板上写下两个字：问题。全班竟没有笑。封面设计也定了题——《问题》的封面由依菡主画：一棵大樟树，叶子全是一片片问号。交稿前一晚，弟弟在草稿纸上按了一个饭粒手印，佳宜犹豫了很久，最后把它留在了封面的角落。',
   cover: {
     src: 'images/stories/19.webp',
-    alt: '教室的美术桌前，几个孩子围着一张画了一半的封面设计稿，画上一棵大樟树的叶子全是问号形状，一个男孩用毛笔歪歪扭扭写字，角落有一枚小小的手印',
+    alt: '教室的美术桌前，几个孩子围着一张画了一半的封面设计稿，画上一棵大樟树的叶子全是问号形状，一个女孩提着毛笔，角落有一枚小小的手印',
     description:
-      '傍晚的教室美术角：一张大画纸铺在两张拼起的课桌上，画面上是一棵枝叶茂盛的大樟树，每一片叶子的形状都像一个小小的问号；几个孩子围在画纸边——一个女孩拿着画笔上色，一个男孩用毛笔在一角写书名，一个胖男孩压着纸边，一个安静的男孩削着铅笔；画纸右下角有一枚小小的、淡淡的手印；窗外有夕阳和掉光叶子的树。专注、明亮、带着庆祝感的气氛。',
+      '傍晚的教室美术角：一张大画纸铺在两张拼起的课桌上，画面上是一棵枝叶茂盛的大樟树，每一片叶子的形状都像一个小小的问号；几个孩子围在画纸边——一个扎两条低辫、穿淡紫开衫的女孩拿着画笔上色，一个齐耳短发、别蓝色发卡、穿墨绿背带裙的女孩提着毛笔，一个穿红运动外套的胖男孩压着纸边，一个戴圆眼镜、穿橙色T恤的男孩削着铅笔；画纸右下角有一枚小小的、淡淡的手印；窗外有夕阳和掉光叶子的树。专注、明亮、带着庆祝感的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a late-afternoon classroom art corner in China. A large sheet of paper on two joined desks, painted with a big camphor tree whose leaves are all shaped like small question marks; children around it — a girl painting with a brush, a boy writing a title in the corner with an ink brush, a chubby boy holding the paper flat, a quiet boy sharpening a pencil; a small faint handprint in the lower corner; sunset and bare trees outside the window. Focused, bright, quietly celebratory mood, no readable text. 4:3."
   },

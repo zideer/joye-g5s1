@@ -9,9 +9,9 @@ export default {
     '一月十七日，结业日。教室扫得干干净净，散学式就在自己班里开。作文集《问题》一人一本，封面角落里印着一个小手印——那是弟弟的。陈老师把她这学期记下的问题念了一遍，最后一条只有三个字：“那，是什么？”是一个一岁半的小孩问的。柜子里的玻璃瓶贴着“六月二十四日开”。放学，弟弟在校门口挣下地跑过来，指着天问“那是什么”。寒假开始了，问题不过寒假。',
   cover: {
     src: 'images/stories/35.webp',
-    alt: '五年级教室里的结业散学式，孩子们围坐成一圈，桌上摆着蓝色封面的作文集，柜子高处放着一个玻璃瓶，门口一个穿棉袄的小男孩张着手跑向一个扎羊角辫的女孩',
+    alt: '五年级教室里的结业散学式，孩子们围坐成一圈，手里捧着蓝色封面的作文集，柜子高处放着一个玻璃瓶，门口一个穿棉袄的小男孩张着手跑向一个别着星星发卡的女孩',
     description:
-      '小学教室里的结业散学式：桌椅围成一圈，孩子们捧着蓝色封面的小册子，有人笑、有人舍不得；讲台边一位女老师抱着册子微笑，身后柜子高处放着一只透明玻璃瓶，贴着标签；窗外冬日的阳光斜进来，照在擦得发亮的地板上；门口，一个穿厚棉袄的一岁多男孩张开两只小手，小跑着扑向一个扎羊角辫的女孩；黑板上留着一行被擦了一半的字。温暖、明亮、有告别也有期待的气氛。',
+      '小学教室里的结业散学式：桌椅围成一圈，孩子们捧着蓝色封面的小册子，有人笑、有人舍不得；讲台边一位女老师抱着册子微笑，身后柜子高处放着一只透明玻璃瓶，贴着空白标签；窗外冬日的阳光斜进来，照在擦得发亮的地板上；门口，一个穿厚棉袄的一岁半男孩张开两只小手，小跑着扑向一个别着星星发卡的女孩；黑板擦得干净。温暖、明亮、有告别也有期待的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school classroom on the last day of the semester. Desks and chairs arranged in a circle, children holding small blue-covered booklets, some smiling, some wistful; a gentle teacher by the podium holding a stack of booklets, a transparent glass bottle with a paper label on the high cabinet behind her; winter sunlight slanting across the freshly cleaned floor; at the doorway a chubby one-year-old boy in a thick padded coat runs toward a braided girl with arms wide open; a half-erased line of chalk words on the blackboard. Warm, bright, farewell-and-hope mood, no readable text. 4:3."
   },

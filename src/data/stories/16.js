@@ -11,7 +11,7 @@ export default {
     src: 'images/stories/16.webp',
     alt: '立冬清晨的操场上，一队小学生在跑步，嘴里呼出白气，穿得圆滚滚的男孩掉在队尾，远处教学楼和光秃秃的樟树，天边是清冷的淡金色',
     description:
-      '立冬清晨的小学操场：天边是清冷的淡金色晨光，一队穿冬季校服的孩子沿着跑道跑步，队伍里有人呼出一团团白汽；一个穿得圆滚滚的胖男孩落在队尾，帽子歪了；操场边是掉光了叶子的樟树，红色教学楼在寒雾里。清冷、清脆、充满活力的冬日早晨气氛。',
+      '立冬清晨的小学操场：天边是清冷的淡金色晨光，一队穿着厚冬衣的孩子沿着跑道跑步，队伍里有人呼出一团团白汽；一个穿红棉袄、戴针织帽的胖男孩落在队尾，帽子歪了；操场边的樟树只剩最后几片黄叶，红色教学楼在寒雾里。清冷、清脆、充满活力的冬日早晨气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an early winter morning on a Chinese primary-school track. Pale-gold cold dawn light on the horizon, a line of children in winter school uniforms running along the track, breath visible as small white puffs; a chubby boy bundled round like a ball trailing at the end, his hat askew; bare-branched camphor trees and a red-brick teaching building in cold mist. Crisp, cold, lively winter-morning mood, no text. 4:3."
   },

@@ -9,9 +9,9 @@ export default {
     '期末复习周开始，佳宜的第三本错题本写到了最后一页。周日下午，妈妈给她买回第四本，深绿色的封皮，像一本小小的账册。她把三本旧错题本摞在一起翻：第一本字歪歪扭扭，第二本开始有了分类，第三本最厚，最后一页贴着那张“0.999”的蓝色便利贴。小队交流错题本，四本四种样子。晚上，弟弟抢过新本子，用蜡笔在第一页画了一个圈。佳宜没有擦，在旁边写下：“错题，是问题留下的脚印。”',
   cover: {
     src: 'images/stories/29.webp',
-    alt: '冬夜的书桌上，三本厚薄不一的旧错题本摞在一起，一本深绿色新本子摊开，第一页有一个蜡笔画的歪圆圈，扎羊角辫的女孩握着笔微笑，旁边是一岁多的弟弟趴在桌边',
+    alt: '冬夜的书桌上，三本厚薄不一的旧错题本摞在一起，一本深绿色新本子摊开，第一页有一个蜡笔画的歪圆圈，别着星星发卡的女孩握着笔微笑，旁边是一岁多的弟弟趴在桌边',
     description:
-      '冬夜书桌的整理时光：台灯下，三本用旧了的错题本摞在一起，本子边角卷起，最下面一本最厚；一本深绿色封皮的新本子摊开，第一页空白处有一个稚气的蜡笔圆圈；扎羊角辫的女孩握着笔坐在桌前，神情温柔；一个一岁多的小男孩趴在桌边，手指还沾着蜡笔的颜色；旁边放着一块橡皮和一支蓝笔。安静、温暖、带着成长气息的夜晚气氛。',
+      '冬夜书桌的整理时光：台灯下，三本用旧了的错题本摞在一起，本子边角卷起，最下面一本最厚；一本深绿色封皮的新本子摊开，第一页空白处有一个稚气的蜡笔圆圈；别着星星发卡的女孩握着笔坐在桌前，神情温柔；一个一岁多的小男孩趴在桌边，手指还沾着蜡笔的颜色；旁边放着一块橡皮和一支蓝笔。安静、温暖、带着成长气息的夜晚气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a winter-night desk scene in China. Under a warm lamp, three well-used notebooks stacked, corners curled, the bottom one thickest; a new dark-green notebook lying open with a childishly crayon-drawn circle on the first page; a braided girl sitting with a pen, gentle expression; a toddler leaning on the table edge, fingers stained with crayon; an eraser and a blue pen nearby. Quiet, warm, quietly-growing winter-evening mood, no readable text. 4:3."
   },

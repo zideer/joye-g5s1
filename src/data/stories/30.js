@@ -9,9 +9,9 @@ export default {
     '期末前最后一个周五，最后一节语文课。大家抱着卷子等着刷题，陈老师却发下白纸：“今天不上课。每人写三个问题，什么都可以问。”教室里炸了锅。子默问“人为什么要学习”，恒之问“读过的书忘了还有用吗”，依菡问“背课文为什么非要一字不差”，佳宜在纸上写了三个问题，又擦了，最后只剩一个：“我真的学会提问了吗？”陈老师一个一个回答，讲到下课铃响还没讲完。',
   cover: {
     src: 'images/stories/30.webp',
-    alt: '期末前的教室里，讲台上放着一摞白纸，孩子们低头在纸上写着什么，黑板上有粉笔写的三个问号，扎羊角辫的女孩握着笔望着窗外',
+    alt: '期末前的教室里，讲台上放着一摞白纸，孩子们低头在纸上写着什么，黑板上有粉笔写的三个问号，别着星星发卡的女孩握着笔望着窗外',
     description:
-      '一月教室里安静的写问题时光：阳光斜照进教室，孩子们低头在空白纸上写着；讲台上，一位女老师坐在椅子边，看着大家；黑板上用粉笔画着三个大小不一的问号，粉笔灰还落在槽里；一个扎羊角辫的女孩握着笔，望向窗外被风吹动的树枝；窗外是冬天的樟树和白色的天。安静、郑重、有一点舍不得的气氛。',
+      '一月教室里安静的写问题时光：阳光斜照进教室，孩子们低头在空白纸上写着；讲台上，一位女老师坐在椅子边，看着大家；黑板上用粉笔画着三个大小不一的问号，粉笔灰还落在槽里；一个别着星星发卡的女孩握着笔，望向窗外被风吹动的树枝；窗外是冬天的樟树和白色的天。安静、郑重、有一点舍不得的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a quiet January classroom in China where children write questions on blank papers. Winter sunlight slanting in; a teacher sitting on the edge of the desk watching them kindly; three chalk question marks of different sizes drawn on the blackboard, chalk dust in the tray; a braided girl with a pen gazing out of the window at bare branches swaying; pale winter sky outside. Quiet, earnest, faintly nostalgic mood, no readable text. 4:3."
   },

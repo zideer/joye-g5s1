@@ -9,9 +9,9 @@ export default {
     '一月十五日，发卷子。陈老师把卷子反扣在桌上，先让每个人问自己一句：这次，我把自己想说的说完了吗？语文九十四，作文扣两分，评语却说“没说完比说完好”；恒之数学一百分，语文却只得八十八，评语是“事实齐备，感情欠费”；子默进步十二分，说“我跟我自己比”。红笔圈出来的不是判决，是问题——佳宜把两处错抄进错题本，忽然觉得，被扣分是件值得高兴的事。',
   cover: {
     src: 'images/stories/33.webp',
-    alt: '教室里发卷子，孩子们翻开反扣在桌上的试卷，一个男孩拿着满分卷子耳朵发红，一个扎羊角辫的女孩看着作文格边的红笔评语，窗外是冬天的光',
+    alt: '教室里发卷子，孩子们翻开反扣在桌上的试卷，一个男孩举着打了一个大红勾的卷子耳朵发红，一个别着星星发卡的女孩看着作文格边的红笔评语，窗外是冬天的光',
     description:
-      '小学教室发卷子的场景：一张张试卷反扣在课桌上，孩子们正翻开，神情各异——有人惊喜，有人懊恼；一个男孩举着满分的数学卷子，耳朵通红；一个扎羊角辫的女孩低头看着作文格子旁边的红笔评语，嘴角有一点笑；讲台边一位女老师拿着一摞卷子含笑看着全班；窗外冬日的阳光照进来，黑板上写着“总分”两个字。安静中有小小波澜的教室气氛。',
+      '小学教室发卷子的场景：一张张试卷反扣在课桌上，孩子们正翻开，神情各异——有人惊喜，有人懊恼；一个戴圆眼镜、穿橙色T恤的男孩举着一张打了一个大红勾的卷子，耳朵通红；一个别着星星发卡的女孩低头看着作文格子旁边红笔圈改的波浪线，嘴角有一点笑；讲台边一位女老师拿着一摞卷子含笑看着全班；窗外冬日的阳光照进来，黑板擦得干净。安静中有小小波澜的教室气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school classroom on report-card day. Test papers flipped face-up on desks, children with mixed expressions of joy and dismay; a boy holding a perfect-score math paper with red ears; a braided girl reading red-pen comments beside her essay grid with a faint smile; a gentle teacher by the podium holding a stack of papers; winter sunlight through windows, chalk words on the blackboard; quiet classroom with small ripples of feeling, no readable text. 4:3."
   },

@@ -11,7 +11,7 @@ export default {
     src: 'images/stories/13.webp',
     alt: '眼镜店的验光室里，一个女孩第一次戴上眼镜，睁大眼睛惊喜地望向窗外的树，旁边三个同学探头看她，镜片上倒映着窗外的绿意',
     description:
-      '傍晚的眼镜店验光室：一个扎马尾的女孩鼻梁上第一次架上一副细框眼镜，眼睛睁得圆圆的，惊讶地望向窗外；窗外一棵树的枝叶在夕光里一层一层分明；三个同学挤在她身后探头看，一个胖男孩憋着笑，一个男孩认真地点头，一个安静的男孩微微笑着；验光仪和镜片架在旁边。温暖、惊喜、带一点点仪式感的气氛。',
+      '傍晚的眼镜店验光室：一个扎两条低辫、穿淡紫开衫的女孩鼻梁上第一次架上一副细框眼镜，眼睛睁得圆圆的，惊喜地望向窗外；窗外一棵树的枝叶在夕光里一层一层分明，倒映在她的镜片上；三个同学挤在她身边——一个穿红运动外套的胖男孩咧嘴笑着，一个别着星星发卡、穿黄背带裙的女孩凑近看，一个戴圆眼镜、穿橙色T恤的男孩认真点头；验光仪和镜片架在旁边。温暖、惊喜、带一点点仪式感的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an optometrist's room in the evening. A girl with a ponytail wearing thin-framed glasses for the first time, eyes wide with wonder, gazing out of a window where a tree's foliage is layered clearly in golden dusk light; three classmates leaning in behind her — a chubby boy stifling a grin, a boy nodding earnestly, a quiet boy smiling gently; optical instruments and lens trays nearby. Warm, surprised, slightly ceremonial mood, no readable text. 4:3."
   },

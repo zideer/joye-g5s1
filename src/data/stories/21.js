@@ -9,9 +9,9 @@ export default {
     '每季度来一次的流动图书车，这周五开进了学校。午休时教学楼前挤满了人，二十多分钟里，清和一直在书车里不出来。佳宜在车上翻到一本一九九八年的旧科普书，书后贴着早已停用的手写借书卡，卡上潦草地排着一串名字，最近的一笔停在二〇〇五年。管理员奶奶说，这书该“退役”了。佳宜把卡要了下来，决定在还书之前，把自己的名字也签上去。回家以后，弟弟用沾着饼干渣的手，在借书卡上按了一枚印。',
   cover: {
     src: 'images/stories/21.webp',
-    alt: '冬日午后的流动图书车旁，孩子们抱着书排队借阅，一个女孩低头翻着一本旧书后的手写借书卡，一个男孩踮脚在车里挑书，车身上画着蓝色的飞鸟',
+    alt: '冬日午后的流动图书车旁，孩子们抱着书排队借阅，一个女孩低头看着一张泛黄的借书卡，一个齐耳短发的女孩踮脚在车里挑书，车身上画着蓝色的飞鸟',
     description:
-      '冬日午后的校园流动图书车场景：一辆涂着淡蓝色、画着飞鸟图案的面包车打开侧门，车厢内是满墙的书架；车门前排着几个抱着书的孩子，一个扎羊角辫的女孩站在车门边，低头看着一本旧书的借书卡，卡片泛黄；一个安静的男孩踮脚在车厢里寻找；一位头发花白的图书管理员坐在小桌后盖章；冬日的阳光斜斜照进来。温暖、怀旧、带着书香的气氛。',
+      '冬日午后的校园流动图书车场景：一辆涂着淡蓝色、画着飞鸟图案的面包车打开侧门，车厢内是满墙的书架；车门前排着几个抱着书的孩子，一个别着星星发卡的女孩站在车门边，低头看着一张泛黄的借书卡，卡片上只有淡淡的铅笔线条；一个齐耳短发、别蓝色格子发卡、穿墨绿背带裙的女孩踮脚在车厢里寻找；一位头发花白的图书管理员坐在小桌后盖章；冬日的阳光斜斜照进来。温暖、怀旧、带着书香的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a mobile library van in a Chinese primary-school yard on a winter afternoon. A light-blue van painted with flying birds open on one side, shelves of books inside; children holding books line up at the door, a braided girl by the door looking down at a yellowed library card in an old book; a quiet boy on tiptoe browsing inside; a white-haired librarian stamping at a small table; slanted winter sunlight. Warm, nostalgic, book-scented mood, no readable text. 4:3."
   },

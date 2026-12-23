@@ -11,7 +11,7 @@ export default {
     src: 'images/stories/27.webp',
     alt: '元旦联欢会的教室里，拉花和气球挂满天花板，一个胖男孩背着扫帚枝扮演的荆条单膝跪地，对面一个男孩伸手扶他，全班同学和老师笑着鼓掌，讲台上放着一个玻璃瓶',
     description:
-      '元旦联欢会的教室：天花板上垂着红金相间的拉花和一串气球，黑板上是彩色的粉笔字和画；教室中央，一个胖男孩背着用扫帚枝做的“荆条”单膝跪地，表情认真；对面站着一个瘦男孩，伸手做扶起状；四周坐着的同学们笑作一团，掌声中有人举着道具和氏璧；讲台上放着一个透明玻璃瓶和一叠白纸；冬日下午的光透过窗玻璃照进来。热闹、喜庆、带点仪式感的气氛。',
+      '元旦联欢会的教室：天花板上垂着红金相间的拉花和一串气球，黑板上是彩色的粉笔画涂鸦；教室中央，一个胖男孩背着用扫帚枝做的“荆条”单膝跪地，表情认真；对面站着一个戴圆眼镜的男孩，伸手做扶起状；四周坐着的同学们笑作一团，掌声中有人举着道具和氏璧；讲台上放着一个透明玻璃瓶和一叠白纸；冬日下午的光透过窗玻璃照进来。热闹、喜庆、带点仪式感的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom during a New Year party. Red and gold garlands and balloons hang from the ceiling, colorful chalk art on the blackboard; in the center, a chubby boy kneels on one knee wearing a bundle of broom twigs tied on his back like thorn branches, earnest face; a slimmer boy reaches out to raise him; classmates around laugh and clap, one holding a cardboard jade disc; a clear glass bottle and stack of white papers on the teacher's desk; winter afternoon light through windows. Festive, joyful, quietly ceremonial mood, no readable text. 4:3."
   },

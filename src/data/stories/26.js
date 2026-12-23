@@ -9,9 +9,9 @@ export default {
     '十二月二十二日冬至，一年里白天最短、黑夜最长的一天。奶奶说“冬至大如年”，一早就和了糯米面，调了芝麻和豆沙两种馅。弟弟第一次上手搓汤圆，搓成了奇形怪状的一堆“小怪物”。天黑得早，奶奶教佳宜唱《数九歌》：一九二九不出手，三九四九冰上走。恒之在群里发来一句：“从明天起，白天一天比一天长。”夜里，一家人围着锅台吃汤圆，锅里的白汽糊了窗子。',
   cover: {
     src: 'images/stories/26.webp',
-    alt: '冬至夜晚的厨房，蒸汽从锅里升起糊住了玻璃，奶奶在灶前盛汤圆，一岁半的男孩坐在台面上按着一个扁扁的糯米团，扎羊角辫的女孩在旁边笑',
+    alt: '冬至夜晚的厨房，蒸汽从锅里升起糊住了玻璃，奶奶在灶前盛汤圆，一岁半的男孩坐在台面上按着一个扁扁的糯米团，别着星星发卡的女孩在旁边笑',
     description:
-      '冬至夜的温暖厨房：一口冒白汽的大锅，玻璃窗被雾气糊住，窗上能隐约看见外面深蓝色的夜；灶台前，奶奶用漏勺舀起汤圆，白胖的汤圆在锅里翻腾；台面上摆着一盘搓好的汤圆和一小碗芝麻馅；一个一岁半的男孩坐在台面边，小手按着一个被按瘪的糯米团，脸上沾着白面粉；扎羊角辫的女孩在旁边笑得直不起腰；吊灯洒下暖光。热气腾腾、充满年味和笑声的冬日夜晚气氛。',
+      '冬至夜的温暖厨房：一口冒白汽的大锅，玻璃窗被雾气糊住，窗上能隐约看见外面深蓝色的夜；灶台前，奶奶用漏勺舀起汤圆，白胖的汤圆在锅里翻腾；台面上摆着一盘搓好的汤圆和一小碗芝麻馅；一个一岁半的男孩坐在台面边，小手按着一个被按瘪的糯米团，脸上沾着白面粉；一个别着星星发卡的女孩在旁边笑得直不起腰；吊灯洒下暖光。热气腾腾、充满年味和笑声的冬日夜晚气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a cozy Chinese kitchen on winter solstice night. A big pot steaming, window glass fogged, faint deep-blue winter night outside; grandma lifting white round dumplings with a skimmer; a plate of hand-rolled tangyuan and a bowl of sesame filling on the counter; a toddler boy sitting on the countertop pressing a flattened dough ball, flour on his cheek; a braided girl laughing beside him; warm pendant light, steam curling. Steamy, festive, full-of-laughter winter-evening mood, no text. 4:3."
   },

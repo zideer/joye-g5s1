@@ -9,9 +9,9 @@ export default {
     '刚学完琦君的《桂花雨》，陈老师就带全班去植物园秋游。桂花坡上，金桂银桂开成一堵香的墙。依菡支起画板，恒之讲桂花用香气“登广告”，清和拿空水瓶收集落花，佳宜摇了一小枝树枝，桂花落在头发上、衣领里、睫毛上——真的下了一场雨。子默更忙：他把竞选稿带到树下练，念一句，被桂花落一层，念到第五遍，终于一句没卡。',
   cover: {
     src: 'images/stories/09.webp',
-    alt: '秋日植物园的桂花树下，一个胖男孩仰头大声念稿子，头发和肩膀上落满金色小花，扎羊角辫的女孩伸手摇树枝，金黄的桂花正纷纷落下',
+    alt: '秋日植物园的桂花树下，一个胖男孩仰头大声念稿子，头发和肩膀上落满金色小花，别着星星发卡的女孩踮脚够着一根树枝，金黄的桂花正纷纷落下',
     description:
-      '秋日午后植物园的桂花坡：一棵开满细碎金桂的树，树下一个胖男孩仰着头大声念着手里的稿子，头发上、肩上落满金黄色的小花；扎羊角辫的女孩踮脚拉住一根树枝，桂花正从枝头纷纷落下，像一场金色的细雨；画面一侧一个女孩在画板上速写，另一个男孩蹲着用瓶子收集落花；远处坡上还有一队穿校服的学生。明亮、芬芳、充满欢笑的秋日气氛。',
+      '秋日午后植物园的桂花坡：一棵开满细碎金桂的树，树下一个胖男孩仰着头大声念着手里的稿子，头发上、肩上落满金黄色的小花；别着星星发卡的女孩踮脚够着一根树枝，桂花正从枝头纷纷落下，像一场金色的细雨；画面一侧一个女孩在画板上速写，另一个男孩蹲着用瓶子收集落花；远处坡上还有一队穿校服的学生。明亮、芬芳、充满欢笑的秋日气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a sweet osmanthus slope in an autumn botanical garden in China. A tree full of clusters of tiny golden osmanthus flowers; under it a chubby boy loudly reciting a paper in his hand, petals covering his hair and shoulders; a braided girl on tiptoe pulling a branch, golden blossoms raining down like fine drizzle; a girl sketching on a board at the side, a quiet boy crouching collecting fallen flowers into a bottle; distant classmates in school uniforms on the slope. Bright, fragrant, joyful autumn mood, no readable text. 4:3."
   },

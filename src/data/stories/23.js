@@ -9,9 +9,9 @@ export default {
     '冬季跳绳比赛，子默吹牛说自己会双摇，其实一下都不会。两周里，他从“跳起来踩绳”练到能连着跳两下；恒之负责讲原理，依菡画了两张“绳子过脚轨迹图”，佳宜负责掐表。比赛那天，子默在三十秒里跳成了两个双摇，绳子第三次绊住脚，他没有垂头丧气，捡起绳子接着跳，跳完了剩下的单摇。裁判老师看了他一眼，在计分表上别了个小星星。',
   cover: {
     src: 'images/stories/23.webp',
-    alt: '冬天下午的操场上，一胖男孩腾空而起，双脚并拢，手里摇着跳绳，绳子在空中划出两道模糊的弧，旁边几个同学抱着外套看他，一个男孩举着秒表',
+    alt: '冬天下午的操场上，一个胖男孩腾空而起，双脚并拢，手里摇着跳绳，绳子在空中划出两道模糊的弧，旁边几个同学抱着外套看他，一个女孩握着秒表，一个女孩举着画了弧线的小纸',
     description:
-      '冬日操场的跳绳比赛场景：夕阳把影子拉得很长，一个胖男孩腾空跳起，双脚并拢，红色棉袄的下摆飞起来，手里的跳绳在空中划出两道重叠的弧线；旁边一个扎羊角辫的女孩握着秒表，一个男孩抱着外套和记分板，一个女孩举着画了弧线分析图的纸；其他同学排成队等待；远处的教学楼亮起第一盏灯。紧张、热烈、带着笑声的冬日黄昏气氛。',
+      '冬日操场的跳绳比赛场景：夕阳把影子拉得很长，一个胖男孩腾空跳起，双脚并拢，红色棉袄的下摆飞起来，手里的跳绳在空中划出两道重叠的弧线；旁边一个别着星星发卡的女孩握着秒表，一个戴圆眼镜、穿橙色棉袄的男孩抱着外套和空白的记分板，一个扎两条低辫的女孩举着一张画了弧线的小纸；其他同学排成队等待；远处的教学楼亮起第一盏灯。紧张、热烈、带着笑声的冬日黄昏气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a jump-rope contest in a Chinese schoolyard on a winter afternoon. Golden dusk light, long shadows; a chubby boy leaping high with feet together, red padded jacket hem flying, his jump rope drawing two overlapping arcs in the air; beside him a braided girl with a stopwatch, a boy holding a jacket and a score sheet, a girl holding up a paper diagram of rope arcs; other children queueing; first lights on in the teaching building. Tense, lively, laughing winter-dusk mood, no text. 4:3."
   },

@@ -9,9 +9,9 @@ export default {
     '周一早自习，佳宜说弟弟的词库还停在九个词上，《小豆子词典》第十行空着。恒之说学说话像砌墙，得一个字一个字地垒。放学后，恒之、依菡和清和跟着佳宜回家看弟弟：依菡画了三张词卡，恒之蹲下来教“姐——姐——”，清和说慢慢来。弟弟把词卡上的小姐姐指了又指，嘴里出来的还是“得得”。佳宜不催了，把词卡贴在冰箱上——有的答案不是等来的，是长出来的。',
   cover: {
     src: 'images/stories/06.webp',
-    alt: '客厅地毯上，一个一岁多的男孩坐在三个五年级孩子中间，手里抓着画有女孩头像的卡片，扎羊角辫的女孩蹲在他面前鼓起腮帮子说话，墙上冰箱贴着三张彩色词卡',
+    alt: '客厅地垫上，一个一岁多的男孩坐着举起画有女孩头像的卡片，戴眼镜的男孩和别着星星发卡的女孩蹲在他面前指着卡片说话，冰箱上贴着三张彩色图画卡',
     description:
-      '温暖的客厅午后：浅色地毯上，一个一岁多的小男孩盘腿坐着，肉乎乎的手举着一张画着扎辫子女孩的卡片；三个五年级孩子围着他——一个短头发男孩蹲下身子认真张嘴示范，一个女孩膝上摊着画笔和未完成的词卡，另一个安静的男孩坐在旁边微笑；背景冰箱上贴着几张彩色词卡，阳光从窗户斜进来。温柔耐心的气氛。',
+      '温暖的客厅午后：浅色地毯上，一个一岁多的小男孩盘腿坐着，肉乎乎的手举着一张画着扎辫子女孩的卡片；三个五年级孩子围着他——一个戴圆眼镜的男孩和别着星星发卡的女孩蹲在他面前，指着卡片认真说话；一个扎两条低辫、穿淡紫开衫的女孩膝上摊着速写本；一个齐耳短发、别蓝色格子发卡的女孩抱着膝盖坐在旁边微笑；背景冰箱上贴着几张彩色图画卡，阳光从窗户斜进来。温柔耐心的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a cozy living-room rug in the afternoon. A one-year-old boy sits cross-legged holding a card with a drawing of a braided girl; three fifth-grade children around him — a short-haired boy crouching and mouthing a word carefully, a girl with a sketchbook and half-finished word cards on her lap, a quiet boy smiling nearby; colorful word cards stuck on the fridge behind, sunlight slanting in. Gentle patient atmosphere, no text on cards. 4:3."
   },

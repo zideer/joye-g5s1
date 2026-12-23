@@ -11,7 +11,7 @@ export default {
     src: 'images/stories/25.webp',
     alt: '放学后的教室里，几个孩子正在排练课本剧，一个胖男孩披着纸做的“铠甲”梗着脖子，一个男孩捋着用毛线做的假胡子，一个女孩举着纸板做的“和氏璧”，课桌被推到教室两侧',
     description:
-      '放学后的教室排练现场：课桌被推到两侧腾出中间场地，黑板上写着节目排练的字样；一个胖男孩披着金纸做的简陋铠甲，梗着脖子瞪眼，一副不服气的样子；一个瘦一点的男孩捋着毛线做成的假胡子，憋笑；一个女孩双手举着一块纸板做的“和氏璧”，纸板中间有一个凹陷；另一个男孩捧着台词本念旁白；地上散着扫帚、彩纸和胶带。热闹、简陋、充满笑料的班级排练气氛。',
+      '放学后的教室排练现场：课桌被推到两侧腾出中间场地，黑板擦得干净；一个胖男孩披着金纸做的简陋铠甲，挺着胸一脸神气；一个戴圆眼镜的男孩捋着毛线做成的假胡子，憋着笑；一个扎两条低辫、穿淡紫开衫的女孩双手举着一块纸板做的“和氏璧”，纸板中间有一个凹陷；另一个齐耳短发、别蓝色发卡、穿墨绿背带裙的女孩捧着台词本念旁白；一个别着星星发卡的女孩站在旁边举手比划，像个小导演；地上散着扫帚、彩纸和胶带。热闹、简陋、充满笑料的班级排练气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom after school turned into a rehearsal space. Desks pushed to the sides, winter dusk light through windows; a chubby boy wearing a makeshift cardboard-and-gold-paper armor, chin raised defiantly; a slimmer boy stroking a beard made of yarn; a girl holding up a cardboard 'jade disc' with a dent in the middle; another boy reading narration from a script; brooms, colored paper and tape on the floor. Lively, makeshift, giggly classroom rehearsal mood, no readable text. 4:3."
   },
